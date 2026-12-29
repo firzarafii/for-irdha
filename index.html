@@ -1,0 +1,246 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#172d27">
+    <title>A Little Question for Irdha</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="noise"></div>
+
+    <header class="topbar">
+        <div class="logo">a little <span>♡</span></div>
+        <div class="top-label">A SPECIAL MESSAGE</div>
+    </header>
+
+    <main>
+
+        <!-- SLIDE 1 -->
+        <section class="slide active" id="slide1">
+            <div class="hero-content">
+                <p class="eyebrow"><span class="dot"></span> JUST FOR YOU</p>
+
+                <h1>
+                    Hey,<br>
+                    <span class="italic">Irdha.</span>
+                </h1>
+
+                <p class="description">
+                    there's something<br>
+                    i've been meaning to tell you.
+                </p>
+
+                <button class="primary-btn" onclick="nextSlide(2)">
+                    Buka dulu ya <span>↗</span>
+                </button>
+
+                <p class="small-note">take your time, no rush.</p>
+            </div>
+
+            <div class="hero-decoration">
+                <span class="decor-circle"></span>
+                <span class="decor-star">✳</span>
+                <span class="decor-heart">♡</span>
+                <span class="decor-number">01 / 05</span>
+            </div>
+        </section>
+
+        <!-- SLIDE 2 -->
+        <section class="slide" id="slide2">
+            <div class="content">
+                <p class="eyebrow">01 — A LITTLE STORY</p>
+
+                <h2>
+                    honestly,<br>
+                    <span class="italic">i didn't expect this.</span>
+                </h2>
+
+                <div class="story-card">
+                    <span class="quote-mark">“</span>
+                    <p>
+                        Awalnya mungkin biasa aja,
+                        tapi entah sejak kapan ada satu
+                        orang yang mulai sering muncul
+                        di pikiran aku.
+                    </p>
+                </div>
+
+                <p class="description">
+                    and somehow, that person is you.
+                </p>
+
+                <button class="primary-btn" onclick="nextSlide(3)">
+                    Lanjut <span>→</span>
+                </button>
+            </div>
+
+            <div class="side-decoration">SOMETHING SPECIAL</div>
+        </section>
+
+        <!-- SLIDE 3 -->
+        <section class="slide" id="slide3">
+            <div class="content">
+                <p class="eyebrow">02 — THE CONFESSION</p>
+
+                <h2>
+                    so here's<br>
+                    <span class="italic">the thing...</span>
+                </h2>
+
+                <div class="confession">
+                    <p>
+                        Aku suka cara kamu jadi diri sendiri.
+                        Suka ngobrol sama kamu, suka hal-hal
+                        kecil tentang kamu, bahkan hal
+                        sederhana yang mungkin nggak kamu sadari.
+                    </p>
+
+                    <p>
+                        I don't know where this will go,
+                        but i'd really like to find out.
+                    </p>
+                </div>
+
+                <button class="primary-btn" onclick="nextSlide(4)">
+                    Terus? <span>→</span>
+                </button>
+            </div>
+
+            <div class="floating-symbol">✳</div>
+        </section>
+
+        <!-- SLIDE 4 -->
+        <section class="slide" id="slide4">
+            <div class="question-content">
+                <p class="eyebrow">03 — THE BIG QUESTION</p>
+
+                <span class="question-heart">♡</span>
+
+                <h2>
+                    Irdha,<br>
+                    <span class="italic">can I ask you something?</span>
+                </h2>
+
+                <p class="question-description">
+                    setelah semua yang aku ceritain,<br>
+                    there's just one thing left to ask.
+                </p>
+
+                <button class="primary-btn question-btn" onclick="nextSlide(5)">
+                    What's the question? <span>↗</span>
+                </button>
+            </div>
+        </section>
+
+        <!-- SLIDE 5 -->
+        <section class="slide" id="slide5">
+            <div class="final-content">
+                <p class="eyebrow">04 — JUST ONE QUESTION</p>
+
+                <div class="final-star">✳</div>
+
+                <h2>
+                    Will you be<br>
+                    <span class="italic">my girlfriend?</span>
+                </h2>
+
+                <p class="final-description">
+                    no pressure, just a little question<br>
+                    from someone who likes you.
+                </p>
+
+                <div class="answer-buttons">
+                    <button class="yes-btn" onclick="answerYes()">
+                        YES! ♡
+                    </button>
+
+                    <button class="no-btn" onclick="answerNo()">
+                        No, sorry
+                    </button>
+                </div>
+
+                <p class="answer-hint">whatever your answer is, it's okay.</p>
+            </div>
+        </section>
+
+        <!-- SLIDE YES -->
+        <section class="slide result-slide" id="slideYes">
+            <div class="result-content">
+                <span class="result-icon">♡</span>
+
+                <p class="eyebrow">A NEW LITTLE BEGINNING</p>
+
+                <h2>
+                    WAIT,<br>
+                    <span class="italic">REALLY?!</span>
+                </h2>
+
+                <p class="result-message">
+                    OKAY, THIS MADE MY DAY!! 
+                    <br><br>
+                    makasih udah mau kasih kesempatan.
+                    semoga kita bisa bikin banyak cerita
+                    indah bareng-bareng.
+                </p>
+
+                <p class="result-footer">
+                    here's to something beautiful. ♡
+                </p>
+
+                <div class="ending-name">for Irdha, with love.</div>
+            </div>
+        </section>
+
+        <!-- SLIDE NO -->
+        <section class="slide result-slide" id="slideNo">
+            <div class="result-content">
+                <span class="result-icon">✿</span>
+
+                <p class="eyebrow">THANK YOU FOR BEING HONEST</p>
+
+                <h2>
+                    it's okay,<br>
+                    <span class="italic">Irdha.</span>
+                </h2>
+
+                <p class="result-message">
+                    makasih udah baca sampai akhir
+                    dan udah jujur sama perasaan kamu.
+                    <br><br>
+                    no hard feelings, semoga hari kamu
+                    selalu menyenangkan.
+                </p>
+
+                <p class="result-footer">
+                    take care, okay? ♡
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <span>MADE WITH A LITTLE COURAGE</span>
+        <span>© 2026</span>
+    </footer>
+
+    <!-- MUSIC -->
+    <audio id="backgroundMusic" src="music.mp3" loop></audio>
+
+    <button class="music-button" id="musicButton" onclick="toggleMusic()">
+        <span id="musicIcon">♫</span>
+        <span id="musicText">PLAY MUSIC</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
